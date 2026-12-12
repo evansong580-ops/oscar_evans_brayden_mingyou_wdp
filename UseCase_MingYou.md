@@ -46,10 +46,12 @@ Alternate flows
 - If Alex selects Scan Again, the system performs another scan.
 - If Alex selects Go Back to Safety, the system returns him to the previous safe page.
 - If Alex chooses not to trust the website, it remains classified according to its scan result.
+
 Exception flows
 - If the scanning API is unavailable, the system displays a message explaining that the website could not be checked.
 - If the URL cannot be scanned, the system informs Alex that the scan was unsuccessful.
 - If Alex's session expires, the system redirects him to the Login page when authentication is required.
+
 Postconditions
 - The website's scan result is recorded in the database.
 - Alex receives a warning if a potential risk is detected.
