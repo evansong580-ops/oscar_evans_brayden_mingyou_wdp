@@ -103,15 +103,18 @@ Main user journey flow
    Alex confirms the deletion.
    
    The system removes the selected scan record and refreshes the scan history display.
+   
 Alternate flows
 - Alex can filter scan records by risk level, date or scan type, if these filters are supported.
 - Alex can cancel a deletion before confirming it.
 - Alex can leave a website's existing risk classification unchanged.
 - If no scan records are available, the system displays a friendly message explaining that there is no scan history yet.
+
 Exception flows
 - If the database cannot retrieve scan records, the system displays an error message.
 - If a scan record cannot be updated or deleted, the system informs Alex that the action was unsuccessful.
 - If Alex's session expires, the system redirects him to the Login page.
+
 Postconditions
 - Alex's scan history is updated.
 - Trusted website records are updated where applicable.
