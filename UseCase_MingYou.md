@@ -40,6 +40,7 @@ Main user journey flow
    The system records the scan result, including the URL, timestamp, risk level and scan type.
    
    Alex can review the record later through his scan history.
+   
 Alternate flows
 - If the website is considered safe, the system allows Alex to continue browsing without displaying a warning.
 - If Alex selects Scan Again, the system performs another scan.
