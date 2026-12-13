@@ -1,4 +1,4 @@
-# Use Case: PWID Requesting Help When Unsure About Online Activities
+# Use Case 1: PWID Requesting Help When Unsure About Online Activities
 
 **Primary Actor:** Alex (PWID User)
 
